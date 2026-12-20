@@ -45,12 +45,22 @@ public class Livro{
     }
 
     public void emprestar(){
-        disponivel = false;
-        System.out.println("Livro emprestado");
+        if(disponivel){
+            disponivel = false;
+            System.out.println("Livro emprestado");
+        }else{
+            System.out.println("Livro não disponivel");
+        }
+       
     }
     public void devolver(){
+        if(disponivel){
+            System.out.println("Livro ja devolvido");
+        } else {
         disponivel = true;
         System.out.println("Livro devolvido");
+        }
+    
     }
 
     public void exibirInformacoes(){
